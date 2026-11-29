@@ -509,6 +509,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0997-find-the-town-judge](https://github.com/varshasaini1868/DSA_With_leetcode/tree/master/0997-find-the-town-judge) |
+| [2076-process-restricted-friend-requests](https://github.com/varshasaini1868/DSA_With_leetcode/tree/master/2076-process-restricted-friend-requests) |
 ## String Matching
 |  |
 | ------- |
@@ -573,4 +574,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0705-design-hashset](https://github.com/varshasaini1868/DSA_With_leetcode/tree/master/0705-design-hashset) |
 | [0706-design-hashmap](https://github.com/varshasaini1868/DSA_With_leetcode/tree/master/0706-design-hashmap) |
+## Union-Find
+|  |
+| ------- |
+| [2076-process-restricted-friend-requests](https://github.com/varshasaini1868/DSA_With_leetcode/tree/master/2076-process-restricted-friend-requests) |
 <!---LeetCode Topics End-->
