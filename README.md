@@ -270,6 +270,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1221-split-a-string-in-balanced-strings](https://github.com/varshasaini1868/DSA_With_leetcode/tree/master/1221-split-a-string-in-balanced-strings) |
 | [1408-string-matching-in-an-array](https://github.com/varshasaini1868/DSA_With_leetcode/tree/master/1408-string-matching-in-an-array) |
 | [1436-destination-city](https://github.com/varshasaini1868/DSA_With_leetcode/tree/master/1436-destination-city) |
+| [1844-replace-all-digits-with-characters](https://github.com/varshasaini1868/DSA_With_leetcode/tree/master/1844-replace-all-digits-with-characters) |
 | [3090-maximum-length-substring-with-two-occurrences](https://github.com/varshasaini1868/DSA_With_leetcode/tree/master/3090-maximum-length-substring-with-two-occurrences) |
 | [3499-maximize-active-section-with-trade-i](https://github.com/varshasaini1868/DSA_With_leetcode/tree/master/3499-maximize-active-section-with-trade-i) |
 | [3501-maximize-active-section-with-trade-ii](https://github.com/varshasaini1868/DSA_With_leetcode/tree/master/3501-maximize-active-section-with-trade-ii) |
